@@ -1,0 +1,55 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/work/proyecto_final/SantaRosa_SistemaRural_Grupo7
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 44 items
+
+tests/test_sistema.py::PruebasHerenciaYPolimorfismo::test_medico_puede_registrar_atencion PASSED [  2%]
+tests/test_sistema.py::PruebasHerenciaYPolimorfismo::test_polimorfismo_rol_y_permisos PASSED [  4%]
+tests/test_sistema.py::PruebasHerenciaYPolimorfismo::test_recepcionista_no_puede_registrar_atencion PASSED [  6%]
+tests/test_sistema.py::PruebasHerenciaYPolimorfismo::test_singleton_una_sola_instancia PASSED [  9%]
+tests/test_sistema.py::PruebasHerenciaYPolimorfismo::test_tres_subclases_heredan_de_usuario PASSED [ 11%]
+tests/test_sistema.py::PruebasRelaciones::test_agenda_del_medico_referencia_sus_citas PASSED [ 13%]
+tests/test_sistema.py::PruebasRelaciones::test_atencion_compone_receta_con_medicamentos_agregados PASSED [ 15%]
+tests/test_sistema.py::PruebasRelaciones::test_cita_compone_atencion PASSED [ 18%]
+tests/test_sistema.py::PruebasRelaciones::test_cita_es_agregacion_con_paciente PASSED [ 20%]
+tests/test_sistema.py::PruebasRelaciones::test_inventario_es_agregacion_de_medicamento PASSED [ 22%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_cita_no_permite_confirmar_una_cita_cancelada PASSED [ 25%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_descontar_stock_insuficiente PASSED [ 27%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_dni_invalido 
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_dni_invalido PASSED [ 29%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_dni_protegido_oculta_informacion PASSED [ 31%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_fecha_nacimiento_invalida 
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_fecha_nacimiento_invalida PASSED [ 34%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_medicamento_stock_no_negativo PASSED [ 36%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_operaciones_sin_sesion_lanzan_error PASSED [ 38%]
+tests/test_sistema.py::PruebasEncapsulamientoYErrores::test_tres_intentos_de_acceso PASSED [ 40%]
+tests/test_sistema.py::PruebasFuncional::test_filter_citas_pendientes PASSED [ 43%]
+tests/test_sistema.py::PruebasFuncional::test_filter_medicamentos_stock_bajo PASSED [ 45%]
+tests/test_sistema.py::PruebasFuncional::test_list_comprehension_codigos_criticos PASSED [ 47%]
+tests/test_sistema.py::PruebasFuncional::test_map_resumen_no_muta_lista_original PASSED [ 50%]
+tests/test_sistema.py::PruebasFuncional::test_reduce_promedio_edad PASSED [ 52%]
+tests/test_sistema.py::PruebasFuncional::test_reduce_valor_total_inventario PASSED [ 54%]
+tests/test_sistema.py::PruebasFactory::test_factory_abierta_a_extension_sin_modificarla PASSED [ 56%]
+tests/test_sistema.py::PruebasFactory::test_factory_crea_subclase_correcta PASSED [ 59%]
+tests/test_sistema.py::PruebasFactory::test_factory_tipo_no_soportado PASSED [ 61%]
+tests/test_sistema.py::PruebasFactory::test_sistema_genera_reporte_inventario PASSED [ 63%]
+tests/test_sistema.py::PruebasFactory::test_sistema_genera_reporte_pacientes PASSED [ 65%]
+tests/test_sistema.py::PruebasExportacionPDF::test_exportar_reporte_genera_pdf_valido PASSED [ 68%]
+tests/test_sistema.py::PruebasExportacionPDF::test_receta_generar_pdf_valido PASSED [ 70%]
+tests/test_sistema.py::PruebasAislamientoServicios::test_atencion_con_medicamento_inexistente_no_deja_cita_a_medias PASSED [ 72%]
+tests/test_sistema.py::PruebasAislamientoServicios::test_falla_en_inventario_no_afecta_citas_ni_pacientes PASSED [ 75%]
+tests/test_sistema.py::PruebasAislamientoServicios::test_falla_en_reportes_no_afecta_inventario PASSED [ 77%]
+tests/test_sistema.py::PruebasAislamientoServicios::test_servicios_son_objetos_distintos_con_datos_compartidos PASSED [ 79%]
+tests/test_sistema.py::PruebasLoginUnicoYRol::test_clave_incorrecta_y_bloqueo_a_los_tres_intentos PASSED [ 81%]
+tests/test_sistema.py::PruebasLoginUnicoYRol::test_elegir_medico_y_recepcionista_dan_permisos_distintos PASSED [ 84%]
+tests/test_sistema.py::PruebasLoginUnicoYRol::test_login_correcto_habilita_elegir_rol PASSED [ 86%]
+tests/test_sistema.py::PruebasLoginUnicoYRol::test_paciente_no_puede_ser_elegido PASSED [ 88%]
+tests/test_sistema.py::PruebasLoginUnicoYRol::test_sin_login_no_se_puede_elegir_rol PASSED [ 90%]
+tests/test_sistema.py::PruebasAtomicidadAtencion::test_cantidad_cero_no_deja_atencion_a_medias PASSED [ 93%]
+tests/test_sistema.py::PruebasAtomicidadAtencion::test_mismo_medicamento_repetido_se_valida_por_el_total PASSED [ 95%]
+tests/test_sistema.py::PruebasAtomicidadAtencion::test_receta_con_segundo_medicamento_sin_stock_no_descuenta_el_primero PASSED [ 97%]
+tests/test_sistema.py::PruebasAceptacionFlujoCompleto::test_login_unico_rol_paciente_cita_atencion_receta_y_stock PASSED [100%]
+
+==================== 44 passed, 7 subtests passed in 0.06s =====================
